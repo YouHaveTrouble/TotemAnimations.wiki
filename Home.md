@@ -1,5 +1,3 @@
-# Totemanimations
-
 ## Usage
 `/totemanimation <player> <custom_model_data>` command allows you to display totem animation with provided CustomModelData to specified player. Obviously, that player has to have resource pack with CustomModelData totems enabled.
 
